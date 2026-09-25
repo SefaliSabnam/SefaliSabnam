@@ -25,6 +25,7 @@
 🏆 **Best Prompt Engineer Award**
 
 ✔ **AI Prompt Engineering Intensive**
+✔ **AI Hybrid Developer Foundation**
 
 </td>
 
