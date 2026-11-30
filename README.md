@@ -6,14 +6,8 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Engineer;Cloud+%26+DevOps+Engineer;AWS+%7C+Terraform+%7C+Kubernetes;LLM+%26+Generative+AI+Explorer" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="SEFALI.gif.gif" width="900" alt="AI Demo">
-</p>
-
 
 https://github.com/user-attachments/assets/abc5ca50-6ff7-45f9-a330-35127606dabd
-
-
 
 
 ---
@@ -245,6 +239,11 @@ Skilled in implementing **CI/CD pipelines**, managing **Infrastructure as Code (
   </a>
 
 </p>
+
+<p align="center">
+  <img src="SEFALI.gif.gif" width="900" alt="AI Demo">
+</p>
+
 
 <p align="center">
   <strong>“Always learning, Always building!”</strong>
