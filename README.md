@@ -9,7 +9,6 @@
 <p align="center">
   <img src="SEFALI.gif.gif" width="900" alt="AI Demo">
 </p>
-[inworld-tts-2_default-1cjfaytmmarvdxei5kjkna__sefali_11-30-2026 10-33-07.mp3](https://github.com/user-attachments/files/35594437/inworld-tts-2_default-1cjfaytmmarvdxei5kjkna__sefali_11-30-2026.10-33-07.mp3)
 
 
 https://github.com/user-attachments/assets/1b42ff82-3188-4b0f-9af1-992206afc134
