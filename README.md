@@ -25,6 +25,7 @@ https://github.com/user-attachments/assets/abc5ca50-6ff7-45f9-a330-35127606dabd
 🏆 **Best Prompt Engineer Award**
 
 ✔ **AI Prompt Engineering Intensive**
+
 ✔ **AI Hybrid Developer Foundation**
 
 </td>
